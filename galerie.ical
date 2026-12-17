@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//hacksw/handcal//NONSGML v1.0//EN
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733542
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873687014/events
@@ -13,7 +13,7 @@ SUMMARY:Blasu Crefft (Gweithdy)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733543
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873687014/events
@@ -23,7 +23,7 @@ SUMMARY:Blasu Crefft (Gweithdy)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733544
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873687014/events
@@ -33,7 +33,7 @@ SUMMARY:Blasu Crefft (Gweithdy)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733545
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873687014/events
@@ -43,7 +43,7 @@ SUMMARY:Blasu Crefft (Gweithdy)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129729091
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873688690/events
@@ -53,7 +53,7 @@ SUMMARY:Clwb Creu: 10-15 Nadolig (Celf Gyhoeddus)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129729090
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873688688/events
@@ -63,7 +63,7 @@ SUMMARY:Clwb Creu: 5-9 Nadolig (Celf Gyhoeddus)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733592
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873669131/events
@@ -73,7 +73,7 @@ SUMMARY:Olwyn Lliw - Gweithdy Celf | Art Workshop (Gweithdy)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733593
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873669131/events
@@ -83,7 +83,7 @@ SUMMARY:Olwyn Lliw - Gweithdy Celf | Art Workshop (Gweithdy)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733594
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873669131/events
@@ -93,7 +93,7 @@ SUMMARY:Olwyn Lliw - Gweithdy Celf | Art Workshop (Gweithdy)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733595
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873669131/events
@@ -103,7 +103,7 @@ SUMMARY:Olwyn Lliw - Gweithdy Celf | Art Workshop (Gweithdy)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719007
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692032/events
@@ -113,7 +113,7 @@ SUMMARY:  Sali Mali: “Ti werth y byd, Sali Mali!” (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719010
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692032/events
@@ -123,7 +123,7 @@ SUMMARY:  Sali Mali: “Ti werth y byd, Sali Mali!” (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719009
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692032/events
@@ -132,8 +132,18 @@ DURATION:PT2H30M
 SUMMARY:  Sali Mali: “Ti werth y byd, Sali Mali!” (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734279
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694144/events
+DTSTART:20270105T111500Z
+DURATION:PT2H30M
+SUMMARY:(Hamddenol | Relaxed) The Angry Birds Movie [U] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733349
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693727/events
@@ -143,7 +153,7 @@ SUMMARY:(Hamddenol | Relaxed) The Cat in the Hat [PG] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129702746
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873690251/events
@@ -152,38 +162,8 @@ DURATION:PT2H30M
 SUMMARY:Allie Bailey – Ultrarunning: Can You Hack It? (Sgwrs/Talk)
 END:VEVENT
 BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719174
-DTSTAMP:20261216T230101Z
-ORGANIZER:CN=The Void:MAILTO:cinema@example.com
-LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
-DTSTART:20261216T100000Z
-DURATION:PT2H30M
-SUMMARY:Avengers: Doomsday [12A] (Sinema)
-END:VEVENT
-BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719175
-DTSTAMP:20261216T230101Z
-ORGANIZER:CN=The Void:MAILTO:cinema@example.com
-LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
-DTSTART:20261216T140000Z
-DURATION:PT2H30M
-SUMMARY:Avengers: Doomsday [12A] (Sinema)
-END:VEVENT
-BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719184
-DTSTAMP:20261216T230101Z
-ORGANIZER:CN=The Void:MAILTO:cinema@example.com
-LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
-DTSTART:20261216T190000Z
-DURATION:PT2H30M
-SUMMARY:Avengers: Doomsday [12A] (Sinema)
-END:VEVENT
-BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129730954
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -193,7 +173,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719185
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -203,7 +183,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719190
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -213,7 +193,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719177
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -223,7 +203,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719186
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -233,7 +213,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719191
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -243,7 +223,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719178
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -253,7 +233,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719192
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -263,7 +243,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719179
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -273,7 +253,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719193
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -283,7 +263,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719180
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -293,7 +273,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719187
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -303,7 +283,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719194
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -313,7 +293,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719181
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -323,7 +303,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719188
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -333,7 +313,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719195
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -343,7 +323,7 @@ SUMMARY:Avengers: Doomsday [12A] - SUBTITLES (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719182
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -353,7 +333,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719189
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -363,7 +343,7 @@ SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719196
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -373,7 +353,7 @@ SUMMARY:Avengers: Doomsday [12A] - SUBTITLES (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719183
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
@@ -382,8 +362,88 @@ DURATION:PT2H30M
 SUMMARY:Avengers: Doomsday [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734264
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
+DTSTART:20270104T140000Z
+DURATION:PT2H30M
+SUMMARY:Avengers: Doomsday [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734267
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
+DTSTART:20270104T190000Z
+DURATION:PT2H30M
+SUMMARY:Avengers: Doomsday [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734263
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
+DTSTART:20270105T140000Z
+DURATION:PT2H30M
+SUMMARY:Avengers: Doomsday [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734269
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
+DTSTART:20270105T190000Z
+DURATION:PT2H30M
+SUMMARY:Avengers: Doomsday [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734265
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
+DTSTART:20270106T140000Z
+DURATION:PT2H30M
+SUMMARY:Avengers: Doomsday [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734270
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
+DTSTART:20270106T190000Z
+DURATION:PT2H30M
+SUMMARY:Avengers: Doomsday [12A] - SUBTITLES (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734266
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
+DTSTART:20270107T140000Z
+DURATION:PT2H30M
+SUMMARY:Avengers: Doomsday [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734271
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692064/events
+DTSTART:20270107T190000Z
+DURATION:PT2H30M
+SUMMARY:Avengers: Doomsday [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734093
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643155/events
@@ -393,7 +453,7 @@ SUMMARY:CAIN (Dawns / Dance)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734094
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643155/events
@@ -403,7 +463,7 @@ SUMMARY:CAIN (Dawns / Dance)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734095
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643155/events
@@ -413,7 +473,7 @@ SUMMARY:CAIN (Dawns / Dance)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734096
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643155/events
@@ -423,7 +483,7 @@ SUMMARY:CAIN (Dawns / Dance)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734097
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643155/events
@@ -433,7 +493,7 @@ SUMMARY:CAIN (Dawns / Dance)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734098
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643155/events
@@ -443,7 +503,7 @@ SUMMARY:CAIN (Dawns / Dance)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734099
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643155/events
@@ -453,7 +513,7 @@ SUMMARY:CAIN (Dawns / Dance)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734100
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643155/events
@@ -463,7 +523,7 @@ SUMMARY:CAIN (Dawns / Dance)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734101
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643155/events
@@ -473,7 +533,7 @@ SUMMARY:CAIN (Dawns / Dance)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732147
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693584/events
@@ -483,7 +543,7 @@ SUMMARY:Carwyn Ellis + Rio 18
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733830
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694040/events
@@ -493,7 +553,7 @@ SUMMARY:Catrin Finch : Notes To Self
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129731596
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693565/events
@@ -502,38 +562,8 @@ DURATION:PT2H30M
 SUMMARY:Clwb Comedi Galeri - Ionawr (Comedi / Comedy)
 END:VEVENT
 BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129717167
-DTSTAMP:20261216T230101Z
-ORGANIZER:CN=The Void:MAILTO:cinema@example.com
-LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873691702/events
-DTSTART:20261216T193000Z
-DURATION:PT2H30M
-SUMMARY:Clwb Comedi Galeri - Rhagfyr (Comedi / Comedy)
-END:VEVENT
-BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734104
-DTSTAMP:20261216T230101Z
-ORGANIZER:CN=The Void:MAILTO:cinema@example.com
-LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873690510/events
-DTSTART:20270111T173000Z
-DURATION:PT2H30M
-SUMMARY:Clwb Drama Sbarc - Blwyddyn 3 & 4 (Drama)
-END:VEVENT
-BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734105
-DTSTAMP:20261216T230101Z
-ORGANIZER:CN=The Void:MAILTO:cinema@example.com
-LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873690511/events
-DTSTART:20270111T183000Z
-DURATION:PT2H30M
-SUMMARY:Clwb Drama Sbarc - Blwyddyn 5 & 6 (Drama)
-END:VEVENT
-BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732299
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693670/events
@@ -543,7 +573,7 @@ SUMMARY:Cynefin (Owen Shiers) + Aneirin Jones Trio (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719198
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -553,7 +583,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719204
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -563,7 +593,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719211
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -573,7 +603,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719199
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -583,7 +613,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719205
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -593,7 +623,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719200
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -603,7 +633,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719206
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -613,7 +643,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719207
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -623,7 +653,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719212
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -633,7 +663,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719208
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -643,7 +673,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719213
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -653,7 +683,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719209
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -663,7 +693,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719214
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -673,7 +703,7 @@ SUMMARY:Dune: Part Three [12A] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719210
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692066/events
@@ -683,7 +713,7 @@ SUMMARY:Dune: Part Three [12A] - SUBTITLES (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129731494
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693545/events
@@ -693,7 +723,7 @@ SUMMARY:Emma Kenny: Murderous Minds (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732297
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693668/events
@@ -703,7 +733,7 @@ SUMMARY:For Wales, See Wales (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732296
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693668/events
@@ -713,7 +743,7 @@ SUMMARY:For Wales, See Wales (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129725623
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692925/events
@@ -723,7 +753,7 @@ SUMMARY:Georgia Ruth : Uncanny Valley (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732300
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -733,7 +763,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732305
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -743,7 +773,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732306
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -753,7 +783,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732307
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -763,7 +793,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732308
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -773,7 +803,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732309
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -783,7 +813,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732311
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -793,7 +823,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732312
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -803,7 +833,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732313
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -813,7 +843,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732304
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -823,7 +853,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732315
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693672/events
@@ -833,7 +863,7 @@ SUMMARY:Groto Siôn Corn (Marchnad Nadolig | Christmas Market)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733133
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693807/events
@@ -842,18 +872,8 @@ DURATION:PT2H30M
 SUMMARY:I Want it All - The Ultimate Queen Experience
 END:VEVENT
 BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732225
-DTSTAMP:20261216T230101Z
-ORGANIZER:CN=The Void:MAILTO:cinema@example.com
-LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693651/events
-DTSTART:20261216T191500Z
-DURATION:PT2H30M
-SUMMARY:It's a Wonderful Life (80th Anniversary) [U] (Sinema)
-END:VEVENT
-BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129716803
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873691652/events
@@ -862,8 +882,108 @@ DURATION:PT2H30M
 SUMMARY:JAMES KETCHELL: UNLIMITED MINDSET (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734302
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694159/events
+DTSTART:20270104T141500Z
+DURATION:PT2H30M
+SUMMARY:Jumanji: Open World [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734297
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694159/events
+DTSTART:20270104T191500Z
+DURATION:PT2H30M
+SUMMARY:Jumanji: Open World [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734294
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694159/events
+DTSTART:20270105T110000Z
+DURATION:PT2H30M
+SUMMARY:Jumanji: Open World [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734303
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694159/events
+DTSTART:20270105T141500Z
+DURATION:PT2H30M
+SUMMARY:Jumanji: Open World [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734298
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694159/events
+DTSTART:20270105T191500Z
+DURATION:PT2H30M
+SUMMARY:Jumanji: Open World [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734295
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694159/events
+DTSTART:20270106T110000Z
+DURATION:PT2H30M
+SUMMARY:Jumanji: Open World [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734304
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694159/events
+DTSTART:20270106T141500Z
+DURATION:PT2H30M
+SUMMARY:Jumanji: Open World [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734300
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694159/events
+DTSTART:20270106T191500Z
+DURATION:PT2H30M
+SUMMARY:Jumanji: Open World [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734296
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694159/events
+DTSTART:20270107T110000Z
+DURATION:PT2H30M
+SUMMARY:Jumanji: Open World [12A] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734305
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694159/events
+DTSTART:20270107T141500Z
+DURATION:PT2H30M
+SUMMARY:Jumanji: Open World [12A] - SUBTITLES (Sinema)
+END:VEVENT
+BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129702744
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873690252/events
@@ -873,7 +993,7 @@ SUMMARY:Kendal Mountain Tour 2027 (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733258
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873684705/events
@@ -883,7 +1003,7 @@ SUMMARY:Llwyfan Cerdd (Cerddoriaeth / Music)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733250
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692733/events
@@ -893,7 +1013,7 @@ SUMMARY:NAZA [15] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719965
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692294/events
@@ -903,7 +1023,7 @@ SUMMARY:NT Live: Hay Fever [TBC] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129719967
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873692295/events
@@ -913,7 +1033,7 @@ SUMMARY:NT Live: The Motive and the Cue [TBC] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733705
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693975/events
@@ -922,38 +1042,8 @@ DURATION:PT2H30M
 SUMMARY:NT Live: Who's Afraid of Virginia Woolf? [TBC] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696820
-DTSTAMP:20261216T230101Z
-ORGANIZER:CN=The Void:MAILTO:cinema@example.com
-LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
-DTSTART:20261216T094500Z
-DURATION:PT2H30M
-SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
-END:VEVENT
-BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696823
-DTSTAMP:20261216T230101Z
-ORGANIZER:CN=The Void:MAILTO:cinema@example.com
-LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
-DTSTART:20261216T111500Z
-DURATION:PT2H30M
-SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
-END:VEVENT
-BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696826
-DTSTAMP:20261216T230101Z
-ORGANIZER:CN=The Void:MAILTO:cinema@example.com
-LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
-DTSTART:20261216T133000Z
-DURATION:PT2H30M
-SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
-END:VEVENT
-BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696821
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -963,7 +1053,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696824
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -973,7 +1063,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696827
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -983,7 +1073,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696822
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -993,7 +1083,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696825
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -1003,7 +1093,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696828
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -1013,7 +1103,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696833
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -1023,7 +1113,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696835
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -1033,7 +1123,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696836
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -1043,7 +1133,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696837
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -1053,7 +1143,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129696839
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873689357/events
@@ -1063,7 +1153,7 @@ SUMMARY:Sioe Nadolig Cyw 2026- CAERNARFON (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734084
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643152/events
@@ -1073,7 +1163,7 @@ SUMMARY:SYMUD
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734085
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643152/events
@@ -1083,7 +1173,7 @@ SUMMARY:SYMUD
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734086
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643152/events
@@ -1093,7 +1183,7 @@ SUMMARY:SYMUD
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734087
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643152/events
@@ -1103,7 +1193,7 @@ SUMMARY:SYMUD
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734088
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643152/events
@@ -1113,7 +1203,7 @@ SUMMARY:SYMUD
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734089
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643152/events
@@ -1123,7 +1213,7 @@ SUMMARY:SYMUD
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734090
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643152/events
@@ -1133,7 +1223,7 @@ SUMMARY:SYMUD
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734091
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643152/events
@@ -1143,7 +1233,7 @@ SUMMARY:SYMUD
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734092
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873643152/events
@@ -1153,7 +1243,7 @@ SUMMARY:SYMUD
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129715819
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873691365/events
@@ -1163,7 +1253,7 @@ SUMMARY:Te Angladd (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129715820
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873691365/events
@@ -1173,7 +1263,7 @@ SUMMARY:Te Angladd (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129715821
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873691365/events
@@ -1183,7 +1273,7 @@ SUMMARY:Te Angladd (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129715822
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873691368/events
@@ -1192,18 +1282,28 @@ DURATION:PT2H30M
 SUMMARY:Te Angladd - RHAGDDANGOSIAD  (Adloniant Theatr)
 END:VEVENT
 BEGIN:VEVENT
-UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129732242
-DTSTAMP:20261216T230101Z
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734276
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
-DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693294/events
-DTSTART:20261216T141500Z
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694142/events
+DTSTART:20270106T111500Z
 DURATION:PT2H30M
-SUMMARY:The Cat in the Hat [PG] (Sinema)
+SUMMARY:The Angry Birds Movie 3 [U] (Sinema)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129734277
+DTSTAMP:20261217T230101Z
+ORGANIZER:CN=The Void:MAILTO:cinema@example.com
+LOCATION:Galeri Caernarfon 2026
+DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873694142/events
+DTSTART:20270107T111500Z
+DURATION:PT2H30M
+SUMMARY:The Angry Birds Movie 3 [U] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733350
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693294/events
@@ -1213,7 +1313,7 @@ SUMMARY:The Cat in the Hat [PG] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733351
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693294/events
@@ -1223,7 +1323,7 @@ SUMMARY:The Cat in the Hat [PG] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129733352
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873693294/events
@@ -1233,7 +1333,7 @@ SUMMARY:The Cat in the Hat [PG] (Sinema)
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc43bf-d1b2-4d72-8507-3795f93402b8-129704962
-DTSTAMP:20261216T230101Z
+DTSTAMP:20261217T230101Z
 ORGANIZER:CN=The Void:MAILTO:cinema@example.com
 LOCATION:Galeri Caernarfon 2026
 DESCRIPTION:https://galericaernarfon.ticketsolve.com/shows/873690343/events
